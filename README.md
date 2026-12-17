@@ -8,6 +8,14 @@ I'm a final-year Computer Science student at Lovely Professional University, gra
 <a href="mailto:giddalurudamodhar6@gmail.com"><img src="assets/email.svg" width="32%" alt="Email"></a>
 </p>
 
+## Certifications
+
+<p>
+<img src="assets/cert-aws.svg" width="32%" alt="AWS Certified Cloud Practitioner">
+<img src="assets/cert-oracle.svg" width="32%" alt="Oracle: OCI AI Foundations Associate">
+<img src="assets/cert-deep-learning.svg" width="32%" alt="Coursera: Deep Learning Specialization">
+</p>
+
 ## Tech stack
 
 Every key is a tool I use. Watch the keyboard type: its screen names the public project where I used the tool, if there is one. The coloured keys are the groups.
@@ -54,5 +62,3 @@ In double-entry bookkeeping, nothing counts until both sides agree. I keep my pr
 - [ATS Resume Scorer](https://github.com/damodharg6/ATS-Resume-Scorer) scores a resume against a job description and suggests what to improve.
 - [SnapClass](https://github.com/damodharg6/SnapClass-AI-Powered-Attendance-System) takes class attendance by face and voice.
 - [Neural Style Transfer](https://github.com/damodharg6/AI-Neural-Style-Transfer) repaints a photo in the style of another picture.
-
-Certificates: AWS Certified Cloud Practitioner, OCI AI Foundations Associate, and Deep Learning Specialization (Coursera).
