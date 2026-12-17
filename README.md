@@ -1,6 +1,6 @@
 # Hi, I'm Giddaluru Damodhar 👋
 
-**Backend + AI Engineer** · Building payment systems and AI agents
+**Backend and AI Engineer** · Network Engineering Enthusiast
 
 ## 💫 About Me
 
