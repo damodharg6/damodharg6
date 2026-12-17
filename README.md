@@ -5,7 +5,6 @@
 ## 💫 About Me
 
 🎓 Final-year B.Tech CSE student at Lovely Professional University (class of 2027)<br>
-💼 Management Trainee in Hyderabad, automating daily reports with Python and AI agents<br>
 🔭 I build backend services and AI agents that are tested, measured and honest about their limits<br>
 🌱 My recent work is payments with Java and Spring Boot, and AI agents with Python and MCP<br>
 🏅 AWS Certified Cloud Practitioner · OCI AI Foundations Associate · Deep Learning Specialization (Coursera)
