@@ -2,7 +2,11 @@
 
 I'm a final-year Computer Science student at Lovely Professional University, graduating in 2027. I build payment systems in Java and AI agents in Python.
 
-Find me on [LinkedIn](https://www.linkedin.com/in/giddaluru-damodhar06/) and [Kaggle](https://www.kaggle.com/giddadamodar), or [send me an email](mailto:giddalurudamodhar6@gmail.com).
+<p>
+<a href="https://www.linkedin.com/in/giddaluru-damodhar06/"><img src="assets/linkedin.svg" width="32%" alt="LinkedIn"></a>
+<a href="https://www.kaggle.com/giddadamodar"><img src="assets/kaggle.svg" width="32%" alt="Kaggle"></a>
+<a href="mailto:giddalurudamodhar6@gmail.com"><img src="assets/email.svg" width="32%" alt="Email"></a>
+</p>
 
 ## Tech stack
 
