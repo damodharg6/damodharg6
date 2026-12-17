@@ -10,22 +10,24 @@ I'm a final-year Computer Science student at Lovely Professional University, gra
 
 ## Tech stack
 
-Every key is a tool I use. Watch the keyboard type: its screen names the project where I used each one. The coloured keys follow the path on the cover, then testing and shipping.
+Every key is a tool I use. Watch the keyboard type: its screen names the public project where I used the tool, if there is one. The coloured keys are the groups.
 
-![A keyboard with 34 tools as keys, grouped by browser, edge, service, database, agent, test and ship. The same tools are listed as text below.](assets/keyboard.svg)
+![A keyboard with 49 tools as keys, grouped by browser, edge, service, database, models, agent, AI coding, test and ship. The same tools are listed as text below.](assets/keyboard.svg)
 
 <details>
 <summary>Read the tech stack as text</summary>
 
-| Stop | Tools |
+| Group | Tools |
 | :--- | :--- |
-| **Browser** | React, TypeScript, JavaScript, Vite, Streamlit, HTML, CSS |
+| **Browser** | React, TypeScript, JavaScript, Vite, HTML, CSS, Streamlit |
 | **Edge** | Nginx |
-| **Service** | Java with Spring Boot, Python with FastAPI and Flask |
-| **Database** | PostgreSQL, MySQL, SQLite, Supabase, SQLAlchemy |
-| **Agent** | MCP, RAG, PyTorch, scikit-learn, OpenCV, MediaPipe, spaCy, NumPy, pandas |
-
-I test with pytest, JUnit 5 and Vitest, and ship with Docker, Terraform, AWS and GitHub Actions.
+| **Service** | Java, Spring Boot, Python, FastAPI, Flask, Kafka |
+| **Database** | PostgreSQL, MySQL, SQLite, Redis, Supabase, SQLAlchemy |
+| **Models** | Gemini, Groq, Llama, OpenAI SDK, Ollama |
+| **Agent** | MCP, RAG, LangChain, LangGraph, Sentence Transformers, PyTorch, scikit-learn, OpenCV, MediaPipe, spaCy, NumPy, pandas |
+| **AI coding** | Claude Code, Cursor, Codex, GitHub Copilot |
+| **Test** | pytest, JUnit 5, Vitest |
+| **Ship** | Docker, GitHub Actions, Kubernetes, Terraform, AWS |
 
 </details>
 
