@@ -23,7 +23,7 @@ Click a card to see the certificate.
 
 ## Tech stack
 
-Every key is a tool I use. Watch the keyboard type: its screen names the public project where I used the tool, if there is one. The coloured keys are the groups.
+Every key is a tool I use. Watch the keyboard type: its screen names the public project where I used the tool, if there is one. The grey keys are the groups.
 
 ![A keyboard with 49 tools as keys, grouped by browser, edge, service, database, models, agent, AI coding, test and ship. The same tools are listed as text below.](assets/keyboard.svg)
 
