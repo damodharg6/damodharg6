@@ -4,6 +4,20 @@ I'm a final-year Computer Science student at Lovely Professional University, gra
 
 Find me on [LinkedIn](https://www.linkedin.com/in/giddaluru-damodhar06/) and [Kaggle](https://www.kaggle.com/giddadamodar), or [send me an email](mailto:giddalurudamodhar6@gmail.com).
 
+## Tech stack
+
+The cover shows the path a request takes. These are the tools I use at each stop.
+
+| Stop | Tools |
+| :--- | :--- |
+| **Browser** | React, TypeScript, JavaScript, Vite, Streamlit, HTML, CSS |
+| **Edge** | Nginx |
+| **Service** | Java with Spring Boot, Python with FastAPI and Flask |
+| **Database** | PostgreSQL, MySQL, SQLite, Supabase, SQLAlchemy |
+| **Agent** | MCP, RAG, PyTorch, scikit-learn, OpenCV, MediaPipe, spaCy, NumPy, pandas |
+
+I test with pytest, JUnit 5 and Vitest, and ship with Docker, Terraform, AWS and GitHub Actions.
+
 ## My ledger
 
 In double-entry bookkeeping, nothing counts until both sides agree. I keep my projects the same way: every claim has its proof beside it.
@@ -21,20 +35,6 @@ In double-entry bookkeeping, nothing counts until both sides agree. I keep my pr
 - PayLedger uses a simulated bank and moves no real money.
 - OpsPilot has run live on 4 of its 8 test scenarios so far.
 - VisionPilot drives a simulated car, not a real one.
-
-## The path a request takes
-
-These are the tools I use at each stop on the cover.
-
-| Stop | Tools |
-| :--- | :--- |
-| **Browser** | React, TypeScript, JavaScript, Vite, Streamlit, HTML, CSS |
-| **Edge** | Nginx |
-| **Service** | Java with Spring Boot, Python with FastAPI and Flask |
-| **Database** | PostgreSQL, MySQL, SQLite, Supabase, SQLAlchemy |
-| **Agent** | MCP, RAG, PyTorch, scikit-learn, OpenCV, MediaPipe, spaCy, NumPy, pandas |
-
-I test with pytest, JUnit 5 and Vitest, and ship with Docker, Terraform, AWS and GitHub Actions.
 
 ## Also on the shelf
 
