@@ -1,4 +1,4 @@
-![Red cloth account book cover with white stitching. It reads: Giddaluru Damodhar, Backend and AI Engineer, network engineering enthusiast. The stitching joins five stops: browser, edge, service, database and agent.](assets/header.svg)
+![Cloth account book cover with white stitching. It reads: Giddaluru Damodhar, Backend and AI Engineer, network engineering enthusiast. The stitching joins five stops: browser, edge, service, database and agent.](assets/header.svg)
 
 I'm a final-year Computer Science student at Lovely Professional University, graduating in 2027. I build payment systems in Java and AI agents in Python.
 
@@ -10,9 +10,9 @@ I'm a final-year Computer Science student at Lovely Professional University, gra
 
 ## Tech stack
 
-Every key is a tool I use. Watch the keyboard type: its screen names the project where I used each one. The red keys follow the path on the cover, then testing and shipping.
+Every key is a tool I use. Watch the keyboard type: its screen names the project where I used each one. The coloured keys follow the path on the cover, then testing and shipping.
 
-![A red keyboard with 34 tools as keys, grouped by browser, edge, service, database, agent, test and ship. The same tools are listed as text below.](assets/keyboard.svg)
+![A keyboard with 34 tools as keys, grouped by browser, edge, service, database, agent, test and ship. The same tools are listed as text below.](assets/keyboard.svg)
 
 <details>
 <summary>Read the tech stack as text</summary>

@@ -1,11 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 510" role="img" aria-labelledby="t d">
 <title id="t">Giddaluru Damodhar, Backend and AI Engineer, network engineering enthusiast</title>
-<desc id="d">A red cloth account book cover. White stitching joins five stops a request passes through: browser, edge, service, database and agent.</desc>
+<desc id="d">A cloth account book cover. White stitching joins five stops a request passes through: browser, edge, service, database and agent.</desc>
 <style>
 .p{fill:#f4b52e;offset-rotate:0deg;animation:go 7s ease-in-out infinite}
 .a{offset-path:path("M106,418 H758")} .b{offset-path:path("M106,418 H492 V276 Q492,236 532,236 H758");animation-delay:3.5s;opacity:0}
 @keyframes go{0%{offset-distance:0%;opacity:0}4%{opacity:1}42%{offset-distance:100%;opacity:1}50%{offset-distance:100%;opacity:1}88%{offset-distance:0%;opacity:1}92%,100%{offset-distance:0%;opacity:0}}
 @media (prefers-reduced-motion:reduce){.p{animation:none;opacity:0}}
+/*cycle*/[fill="#a81f24"]{fill:#224fb8;animation:cff 60s linear infinite}@keyframes cff{0.00%,15.33%{fill:#224fb8}16.67%,32.00%{fill:#a01e6a}33.33%,48.67%{fill:#126341}50.00%,65.33%{fill:#7426cc}66.67%,82.00%{fill:#145f6e}83.33%,98.67%{fill:#a81f24}100%{fill:#224fb8}}
+[fill="#8f1519"]{fill:#1a419d;animation:cnf 60s linear infinite}@keyframes cnf{0.00%,15.33%{fill:#1a419d}16.67%,32.00%{fill:#871658}33.33%,48.67%{fill:#0d5236}50.00%,65.33%{fill:#611caf}66.67%,82.00%{fill:#0f4f5c}83.33%,98.67%{fill:#8f1519}100%{fill:#1a419d}}
+/*end*/
 </style>
 <defs><pattern id="w" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0,1.5H3M3,4.5H6" stroke="#fff" stroke-opacity=".07" stroke-width="1.6"/><path d="M1.5,3V6M4.5,0V3" stroke="#000" stroke-opacity=".1" stroke-width="1.6"/></pattern></defs>
 <rect width="900" height="510" rx="10" fill="#a81f24"/><rect width="900" height="510" rx="10" fill="url(#w)"/>
