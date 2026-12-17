@@ -6,7 +6,12 @@ Find me on [LinkedIn](https://www.linkedin.com/in/giddaluru-damodhar06/) and [Ka
 
 ## Tech stack
 
-The cover shows the path a request takes. These are the tools I use at each stop.
+Every key is a tool I use. Watch the keyboard type: its screen names the project where I used each one. The red keys follow the path on the cover, then testing and shipping.
+
+![A red keyboard with 34 tools as keys, grouped by browser, edge, service, database, agent, test and ship. The same tools are listed as text below.](assets/keyboard.svg)
+
+<details>
+<summary>Read the tech stack as text</summary>
 
 | Stop | Tools |
 | :--- | :--- |
@@ -17,6 +22,8 @@ The cover shows the path a request takes. These are the tools I use at each stop
 | **Agent** | MCP, RAG, PyTorch, scikit-learn, OpenCV, MediaPipe, spaCy, NumPy, pandas |
 
 I test with pytest, JUnit 5 and Vitest, and ship with Docker, Terraform, AWS and GitHub Actions.
+
+</details>
 
 ## My ledger
 
