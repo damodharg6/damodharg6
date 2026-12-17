@@ -16,8 +16,8 @@ Click a card to see the certificate.
 <a href="https://learn.microsoft.com/api/credentials/share/en-us/GIDDALURUDAMODHAR-6819/458FC7FED8981EEF"><img src="assets/cert-azure.svg" width="32%" alt="Microsoft Certified: Azure Administrator Associate"></a>
 <a href="https://www.credly.com/badges/8ed34535-bfb6-4a59-8ef6-cd3c3cda9dfb"><img src="assets/cert-aws.svg" width="32%" alt="AWS Certified Cloud Practitioner"></a>
 <a href="https://drive.google.com/file/d/1bSs94riycJwF4T4dkFxV8bztVVlkBc3d/view"><img src="assets/cert-oracle.svg" width="32%" alt="Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate"></a>
-<a href="https://www.coursera.org/account/accomplishments/specialization/BV0H02EC1DC0"><img src="assets/cert-machine-learning.svg" width="32%" alt="Machine Learning Specialization, Stanford Online and DeepLearning.AI"></a>
 <a href="https://www.coursera.org/account/accomplishments/specialization/SVM2I1T7XJVP"><img src="assets/cert-deep-learning.svg" width="32%" alt="Deep Learning Specialization, DeepLearning.AI"></a>
+<a href="https://www.coursera.org/account/accomplishments/specialization/BV0H02EC1DC0"><img src="assets/cert-machine-learning.svg" width="32%" alt="Machine Learning Specialization, Stanford Online and DeepLearning.AI"></a>
 <a href="https://academy.claude.com/verify/faab449e41092618de15f068106e2880"><img src="assets/cert-claude-code.svg" width="32%" alt="Claude Code 101, Claude Academy by Anthropic"></a>
 </p>
 
