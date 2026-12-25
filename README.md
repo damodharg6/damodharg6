@@ -1,6 +1,6 @@
 ![Cloth account book cover with white stitching. It reads: Giddaluru Damodhar, Backend and AI Engineer, network engineering enthusiast. The stitching joins five stops: browser, edge, service, database and agent.](assets/header.svg)
 
-I'm a final-year Computer Science student at Lovely Professional University, Punjab, India, graduating in 2027. I build payment systems in Java and AI systems in Python. [Try my three newest projects in your browser](#newest-projects).
+I'm a final-year Computer Science student at Lovely Professional University, Punjab, India, graduating in 2027.
 
 <p>
 <a href="https://www.linkedin.com/in/giddaluru-damodhar06/"><img src="assets/linkedin.svg" width="32%" alt="LinkedIn"></a>
