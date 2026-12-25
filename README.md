@@ -54,11 +54,11 @@ Click a picture to try the project in your browser. There is nothing to install 
 <a href="https://policy-rag-assistant-topaz.vercel.app/try.html"><img src="assets/card-policy-rag.png" width="32%" alt="Policy RAG Assistant: an answer about keeping bank records, beside the page with the exact sentence marked"></a>
 </p>
 
-| Project | What it does | Built with |
-| :--- | :--- | :--- |
-| **FraudShield**<br>[Website](https://fraudshield-two-theta.vercel.app) · [Code](https://github.com/damodharg6/fraudshield) | Decides on a card payment while it happens: approve it, stop it or ask a person. It always says why. | Java, Spring Boot, Kafka, Redis, PostgreSQL, PyTorch |
-| **GaugeWitness**<br>[Website](https://gaugewitness.vercel.app) · [Code](https://github.com/damodharg6/gaugewitness) | Points a camera at the real gauge in a plant, so a hacked control screen cannot hide the true pressure. | Vision transformer, PyTorch, OpenCV, RAG, FastAPI |
-| **Policy RAG Assistant**<br>[Website](https://policy-rag-assistant-topaz.vercel.app) · [Code](https://github.com/damodharg6/policy-rag-assistant) | Answers questions about Reserve Bank of India rules and shows the exact page for every sentence. | Python, FastAPI, PostgreSQL, Ollama, React |
+| Project | What it does |
+| :--- | :--- |
+| **FraudShield**<br>[Website](https://fraudshield-two-theta.vercel.app) · [Code](https://github.com/damodharg6/fraudshield) | Decides on a card payment while it happens: approve it, stop it or ask a person. It always says why.<br>Built with Java, Spring Boot, Kafka, Redis, PostgreSQL, PyTorch. |
+| **GaugeWitness**<br>[Website](https://gaugewitness.vercel.app) · [Code](https://github.com/damodharg6/gaugewitness) | Points a camera at the real gauge in a plant, so a hacked control screen cannot hide the true pressure.<br>Built with a vision transformer, PyTorch, OpenCV, RAG, FastAPI. |
+| **Policy RAG Assistant**<br>[Website](https://policy-rag-assistant-topaz.vercel.app) · [Code](https://github.com/damodharg6/policy-rag-assistant) | Answers questions about Reserve Bank of India rules and shows the exact page for every sentence.<br>Built with Python, FastAPI, PostgreSQL, Ollama, React. |
 
 ## My ledger
 
